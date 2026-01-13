@@ -1,0 +1,1 @@
+export type PeriodType = 'jour' | 'semaine' | 'mois' | 'tout';
